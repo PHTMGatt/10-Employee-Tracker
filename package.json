@@ -1,4 +1,8 @@
 {
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test/"
+  },
   "dependencies": {
     "asciiart-logo": "^0.2.7",
     "chalk": "^5.4.1",
