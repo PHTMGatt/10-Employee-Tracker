@@ -49,7 +49,7 @@ Needs Node.js 22 or newer and PostgreSQL.
 - **View:** departments, roles and employees, plus employees by manager or by department, as tables.
 - **Add:** departments, roles and employees. Names cannot be blank and salaries have to be numbers.
 - **Update:** an employee's role or manager. Nobody can be picked as their own manager.
-- **Delete:** departments, roles and employees. Deleting a department also deletes its roles and the people in them, so the menu counts them and asks first.
+- **Delete:** departments, roles and employees. Deleting a department also deletes its roles and the people in them, so the menu counts them and asks first. The count is taken before you answer, so run one menu at a time: a person added from somewhere else while it waits would be deleted too.
 - **Keep going:** if one action fails, it says why and returns to the menu.
 
 ## Database
